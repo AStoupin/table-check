@@ -1,0 +1,5 @@
+{
+  "name": "Oracle PL/SQL Script Generator",
+  "description": "A utility to generate Oracle maintenance scripts, specifically for finding hidden characters like chr(0) in table columns.",
+  "requestFramePermissions": []
+}
